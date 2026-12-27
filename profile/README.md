@@ -40,7 +40,7 @@ auxid validate
 
 ## Packages
 
-`auxid add package` puts a package into your project, at a version that was validated. `auxid packages` lists them all. The others are added with CMake, as their READMEs show.
+`auxid add package` puts a package into your project, at a version that was validated. `auxid packages` lists them all. What is downloaded is checked against a SHA-256, so a package that was tampered with is refused.
 
 | Package | Description | Installing | Repository |
 |---|---|---|---|
@@ -51,10 +51,10 @@ auxid validate
 | ianet-tls | TLS 1.3 and 1.2 for clients and servers, without a socket | `auxid add package ianet-tls` | [auxid-org/ianet](https://github.com/auxid-org/ianet) |
 | ianet-web | A web server and a web client, with HTTPS | `auxid add package ianet-web` | [auxid-org/ianet](https://github.com/auxid-org/ianet) |
 | iausb | Finding USB devices, and bulk transfers, on top of libusb | `auxid add package iausb` | [auxid-org/iausb](https://github.com/auxid-org/iausb) |
-| impaws | Importing 3D assets: glTF, FBX, OBJ, PLY and STL | [With CMake](https://github.com/auxid-org/impaws#quick-start) | [auxid-org/impaws](https://github.com/auxid-org/impaws) |
-| iaghi | Graphics and compute over Vulkan 1.3 and WebGPU | [With CMake](https://github.com/auxid-org/iaghi#quick-start) | [auxid-org/iaghi](https://github.com/auxid-org/iaghi) |
-| iavis | Real-time 3D and large-scale 2D visualization, on top of iaghi | [With CMake](https://github.com/auxid-org/iavis#quick-start) | [auxid-org/iavis](https://github.com/auxid-org/iavis) |
-| lavista | Desktop apps with a web page as their interface, in the webview of the operating system | [With CMake](https://github.com/auxid-org/lavista#quick-start) | [auxid-org/lavista](https://github.com/auxid-org/lavista) |
+| impaws | Importing 3D assets: glTF, FBX, OBJ, PLY and STL | `auxid add package impaws` | [auxid-org/impaws](https://github.com/auxid-org/impaws) |
+| iaghi | Graphics and compute over Vulkan 1.3 and WebGPU | `auxid add package iaghi` | [auxid-org/iaghi](https://github.com/auxid-org/iaghi) |
+| iavis | Real-time 3D and large-scale 2D visualization, on top of iaghi | `auxid add package iavis` | [auxid-org/iavis](https://github.com/auxid-org/iavis) |
+| lavista | Desktop apps with a web page as their interface, in the webview of the operating system | `auxid add package lavista` | [auxid-org/lavista](https://github.com/auxid-org/lavista) |
 | logic-blocks | A visual logic engine: build logic by placing blocks and wiring them together | - | Not public. Available to IASoft partners |
 | cleancheck | An embeddable checker for Lean 4 proofs | - | Not public. Available to IASoft partners |
 
